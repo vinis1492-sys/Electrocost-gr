@@ -15,7 +15,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - uses: android-actions/setup-android@v3
       - run: |
           npm init -y
           npm install --save-exact @capacitor/core@7 @capacitor/cli@7 @capacitor/android@7
